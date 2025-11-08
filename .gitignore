@@ -1,0 +1,10 @@
+.DS_Store
+.env
+bin/
+*.exe
+*.log
+*.out
+*.db
+*.sqlite
+.vscode/
+.idea/
